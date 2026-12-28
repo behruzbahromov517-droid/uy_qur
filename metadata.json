@@ -1,0 +1,6 @@
+{
+  "name": "Shadow City",
+  "description": "3D post-apocalyptic survival base building, defense, power management, and modular construction game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
